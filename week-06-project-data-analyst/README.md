@@ -24,3 +24,5 @@ Mode SQL, Microsoft Learn
 - [ ] 2 SQL questions/day logged in ../sql-practice/
 - [ ] Weekly output shipped and linked in main README log
 - [ ] Sunday check-in done
+
+📅 **Day-by-day plan with study links, practice questions and daily DSA:** [DAYS.md](DAYS.md)

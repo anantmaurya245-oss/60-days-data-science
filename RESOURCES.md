@@ -48,7 +48,7 @@ Rule: finish the resource for the current week before opening a new one. One mai
 - Ask Muse in chat: paste your code + error + what you expected. Struggle 15 minutes first.
 
 ## Full-stack development
-See [FULL-STACK-ROADMAP.md](FULL-STACK-ROADMAP.md) — The Odin Project / freeCodeCamp, MDN, React, Node.js.
+Separate repo: [full-stack-development](https://github.com/anantmaurya245-oss/full-stack-development) — The Odin Project / freeCodeCamp, MDN, React, Node.js.
 
 ## BTech CSE (AI & ML) complete subjects
-See [BTECH-CSE-AIML-ROADMAP.md](BTECH-CSE-AIML-ROADMAP.md) — CS50, NPTEL, Striver, NeetCode, semester-wise.
+Separate repo: [btech-cse-ai-ml](https://github.com/anantmaurya245-oss/btech-cse-ai-ml) — CS50, NPTEL, Striver, NeetCode, semester-wise.

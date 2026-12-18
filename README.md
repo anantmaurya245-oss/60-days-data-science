@@ -20,8 +20,8 @@ This repo is my 2-month sprint to become internship-ready for **Data Science, ML
 - 🗄️ [sql-practice/](sql-practice/) — daily SQL solutions
 - 🚀 [projects/](projects/) — Project 1 (Data Analyst) and Project 2 (DS/ML)
 - 📄 [resume/](resume/) · 🎤 [interview-prep/](interview-prep/)
-- 🌐 [FULL-STACK-ROADMAP.md](FULL-STACK-ROADMAP.md) — full-stack development track
-- 🎓 [BTECH-CSE-AIML-ROADMAP.md](BTECH-CSE-AIML-ROADMAP.md) — complete BTech CSE AI/ML subjects + resources
+- 🌐 Full-stack track (separate repo): [full-stack-development](https://github.com/anantmaurya245-oss/full-stack-development)
+- 🎓 BTech CSE AI/ML track (separate repo): [btech-cse-ai-ml](https://github.com/anantmaurya245-oss/btech-cse-ai-ml)
 
 ## Roadmap
 | Week | Dates | Focus | Ships |

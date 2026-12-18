@@ -46,3 +46,9 @@ Rule: finish the resource for the current week before opening a new one. One mai
 ## When stuck
 - Hindi explanations: Krish Naik / CodeWithHarry on YouTube — for unblocking only, not the main path
 - Ask Muse in chat: paste your code + error + what you expected. Struggle 15 minutes first.
+
+## Full-stack development
+See [FULL-STACK-ROADMAP.md](FULL-STACK-ROADMAP.md) — The Odin Project / freeCodeCamp, MDN, React, Node.js.
+
+## BTech CSE (AI & ML) complete subjects
+See [BTECH-CSE-AIML-ROADMAP.md](BTECH-CSE-AIML-ROADMAP.md) — CS50, NPTEL, Striver, NeetCode, semester-wise.

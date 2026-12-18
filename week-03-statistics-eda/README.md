@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Descriptive stats, distributions, hypothesis testing, A/B basics, EDA + visualisation.
+
+## Study from
+StatQuest, Kaggle Data Visualization
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

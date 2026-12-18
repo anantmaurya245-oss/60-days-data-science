@@ -1,0 +1,81 @@
+customer_id,customer_name,city,signup_date,segment
+C001,Priya Sharma,Pune,15/02/2025,Silver
+C002,Rohan Kaur,Delhi,,
+C003,Priya Patel,Hyderabad,2025-01-15,Gold
+C004,Priya Verma, Bengaluru ,2025-05-20,
+C005,Aarav Patel, Bengaluru ,,
+C006,Vikram Verma,Jaipur,2025-05-20,Bronze
+C007,Aarav Mehta,Mumbai,,gold
+C008,Ananya Gupta,Mumbai,15/02/2025,Bronze
+C009,Priya Sharma,Hyderabad,2025-01-15,Bronze
+C010,Ananya Patel,Pune,2025-01-15,gold
+C011,Arjun Sharma,Hyderabad,2025-01-15,
+C012,Karan Mehta,delhi,2025-05-20,Silver
+C013,Priya Sharma, Bengaluru ,2025-03-02,Gold
+C014,Sneha Mehta,Delhi,02-04-2025,Bronze
+C015,Meera Kaur,delhi,15/02/2025,Bronze
+C016,Ananya Verma,Pune,,Gold
+C017,Isha Kaur,Mumbai,2025-05-20,Silver
+C018,Rohan Singh,Hyderabad,2025-03-02,
+C019,Sneha Kaur,delhi,2025-01-15,Silver
+C020,Aarav Mehta,delhi,02-04-2025,Bronze
+C021,Priya Verma,delhi,15/02/2025,gold
+C022,Vikram Kaur,Jaipur,15/02/2025,Bronze
+C023,Rohan Verma,Pune,,
+C024,Vikram Patel,Hyderabad,2025-03-02,Silver
+C025,Rohan Patel,Jaipur,2025-01-15,Gold
+C026,Priya Verma,Mumbai,,gold
+C027,Isha Sharma,Hyderabad,02-04-2025,
+C028,Meera Patel,Pune,2025-05-20,Gold
+C029,Priya Kaur,Pune,,Bronze
+C030,Priya Gupta,Hyderabad,15/02/2025,gold
+C031,Aarav Kaur,Pune,2025-05-20,Silver
+C032,Arjun Sharma,Pune,,
+C033,Isha Verma,Mumbai,2025-03-02,Silver
+C034,Arjun Mehta,Chandigarh,2025-05-20,Bronze
+C035,Meera Sharma,Delhi,2025-03-02,Bronze
+C036,Sneha Sharma, Bengaluru ,2025-05-20,Gold
+C037,Priya Kaur,Jaipur,2025-01-15,
+C038,Rohan Verma,Jaipur,2025-05-20,Silver
+C039,Karan Patel,Hyderabad,15/02/2025,
+C040,Sneha Kaur,Pune,02-04-2025,Bronze
+C041,Meera Patel,Jaipur,2025-01-15,Silver
+C042,Sneha Sharma,delhi,2025-01-15,
+C043,Arjun Verma, Bengaluru ,2025-01-15,Gold
+C044,Aarav Verma,Delhi,2025-01-15,Bronze
+C045,Priya Patel, Bengaluru ,2025-03-02,gold
+C046,Sneha Patel,Mumbai,,
+C047,Isha Singh, Bengaluru ,02-04-2025,gold
+C048,Sneha Sharma,Delhi,,gold
+C049,Ananya Singh,Hyderabad,02-04-2025,Gold
+C050,Priya Sharma,Hyderabad,,Bronze
+C051,Priya Verma, Bengaluru ,15/02/2025,
+C052,Meera Verma,Hyderabad,15/02/2025,Bronze
+C053,Meera Verma,Delhi,02-04-2025,
+C054,Priya Sharma,Chandigarh,2025-01-15,Silver
+C055,Rohan Singh,Jaipur,02-04-2025,Silver
+C056,Vikram Sharma,Mumbai,02-04-2025,Gold
+C057,Vikram Gupta,Jaipur,2025-03-02,gold
+C058,Arjun Kaur,Jaipur,15/02/2025,Silver
+C059,Karan Verma,Chandigarh,2025-05-20,
+C060,Aarav Kaur,delhi,2025-01-15,Gold
+C061,Isha Singh,Mumbai,2025-01-15,
+C062,Priya Mehta,Mumbai,2025-01-15,
+C063,Priya Kaur, Bengaluru ,02-04-2025,Gold
+C064,Isha Verma,Chandigarh,2025-05-20,Gold
+C065,Vikram Kaur,delhi,2025-03-02,Silver
+C066,Ananya Verma,Pune,02-04-2025,Silver
+C067,Karan Singh,delhi,2025-01-15,Gold
+C068,Meera Patel,Delhi,2025-01-15,
+C069,Sneha Patel,Pune,15/02/2025,Bronze
+C070,Priya Verma,delhi,2025-03-02,Silver
+C071,Meera Mehta,Pune,2025-05-20,
+C072,Aarav Kaur,Pune,,Gold
+C073,Rohan Gupta,Delhi,2025-01-15,
+C074,Rohan Gupta,Pune,2025-05-20,Silver
+C075,Ananya Verma,Pune,2025-05-20,gold
+C076,Karan Mehta,Chandigarh,2025-01-15,gold
+C077,Karan Sharma,Chandigarh,2025-03-02,Silver
+C078,Karan Verma,Jaipur,2025-05-20,gold
+C079,Arjun Sharma,Delhi,2025-01-15,Silver
+C080,Arjun Sharma,delhi,2025-05-20,

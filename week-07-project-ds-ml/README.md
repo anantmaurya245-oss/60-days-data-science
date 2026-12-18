@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Project 2: predictive ML, baseline vs final model, error analysis, Streamlit demo. See ../projects/project-2-ds-ml/.
+
+## Study from
+scikit-learn docs, Streamlit docs
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

@@ -1,0 +1,504 @@
+order_id,customer_id,order_date,category,product,price_inr,quantity,discount_pct,status
+ORD0051,C047,02/04/2026,Books,ML Book,499,-1,20,
+ORD0181,C049,2026-11-24,Sports,Chair,2499,1,5,Cancelled
+ORD0401,C054,2026-03-12,Home,Mixer,1299,1,5,Delivered
+ORD0155,C076,2026-06-06,Home,Novel,999,1,20,Pending
+ORD0053,C015,2026-01-18,Sports,T-Shirt,999,1,20,
+ORD0326,C074,,Fashion,Smartwatch,3999,1,10,
+ORD0460,C064,2026-06-25,Electronics,Novel,3999,3,5,Pending
+ORD0249,C081,06/01/2026,Home,Mixer,1499,1,10,
+ORD0038,C061,2026-02-28,Sports,Chair,999,0,15,Returned
+ORD0149,C003,16/05/2026,Electronics,Chair,1299,1,15,Pending
+ORD0216,C051,2026-08-04,Home,Cycle Helmet,,3,5,Cancelled
+ORD0278,C052,2026-05-09,Sports,Cycle Helmet,5999,1,,
+ORD0049,C021,2026-07-11,Home,Dumbbell,799,2,10,
+ORD0190,C032,17/03/2026,Home,Yoga Mat,499,2,15,Returned
+ORD0452,C080,2026-11-15,Sports,T-Shirt,999,1,0,Returned
+ORD0349,C057,16/02/2026,Electronics,Python Book,499,-1,,Returned
+ORD0133,C048,05/11/2026,Home,Chair,1999,1,20,Delivered
+ORD0239,C058,2026-11-25,Home,ML Book,1299,1,0,Delivered
+ORD0462,C018,2026-04-01,Home,Python Book,1999,2,,Cancelled
+ORD0089,C029,,Sports,Cycle Helmet,1299,1,10,Pending
+ORD0296,C033,2026-04-08,Electronics,Mixer,3999,1,10,Delivered
+ORD0171,C055,28/11/2026,Books,Chair,,-1,5,Delivered
+ORD0024,C004,2026-04-21,Fashion,Headphones,5999,1,10,Delivered
+ORD0393,C070,2026-10-07,Books,Smartwatch,,3,15,
+ORD0175,C054,2026-03-15, electronics ,Jacket,1299,1,15,Cancelled
+ORD0405,C080,2026-07-20, electronics ,Cycle Helmet,3999,1,5,Returned
+ORD0132,C005,28/10/2026,Fashion,Lamp,5999,-1,5,delivered
+ORD0168,C024,27/07/2026, electronics ,ML Book,499,1,15,Delivered
+ORD0032,C002,23/05/2026,Books,T-Shirt,1999,1,10,Delivered
+ORD0200,C062,, electronics ,Shoes,499,1,20,Delivered
+ORD0383,C018,2026-01-16, electronics ,Dumbbell,2499,1,,Pending
+ORD0343,C020,04/10/2026,Electronics,Mixer,1299,1,0,Delivered
+ORD0011,C085,03/05/2026, electronics ,Cycle Helmet,1299,2,15,Returned
+ORD0298,C038,2026-04-06,Electronics,Dumbbell,,0,,Returned
+ORD0220,C018,28/07/2026, electronics ,Shoes,3999,1,,delivered
+ORD0332,C074,2026-01-15,Fashion,Shoes,1999,0,0,Delivered
+ORD0424,C082,09/02/2026,Fashion,Cycle Helmet,3999,3,0,
+ORD0360,C068,2026-10-17, electronics ,Headphones,3999,2,,Pending
+ORD0309,C050,2026-10-09,Books,Dumbbell,1299,0,5,Pending
+ORD0330,C068,17/02/2026,Home,ML Book,,3,0,Delivered
+ORD0131,C010,2026-06-20, electronics ,Mixer,3999,1,,Cancelled
+ORD0470,C035,,Books,Headphones,1999,2,,
+ORD0418,C037,01/04/2026,Fashion,Python Book,499,1,,Pending
+ORD0268,C067,2026-09-22,Electronics,Smartwatch,,1,0,Delivered
+ORD0113,C057,2026-03-27,Electronics,ML Book,2499,1,5,Returned
+ORD0110,C068,2026-09-13,Electronics,Jacket,,1,10,
+ORD0011,C085,03/05/2026, electronics ,Cycle Helmet,1299,2,15,Returned
+ORD0142,C069,,Electronics,Mixer,1299,0,20,
+ORD0347,C015,2026-08-26,Fashion,Cycle Helmet,1499,1,,
+ORD0263,C022,2026-08-12,Home,Headphones,999,1,5,
+ORD0046,C065,2026-08-23,Books,ML Book,1499,2,0,Cancelled
+ORD0435,C069,05/11/2026, electronics ,Shoes,3999,1,5,Cancelled
+ORD0250,C017,2026-02-01,Books,T-Shirt,2499,0,0,Pending
+ORD0339,C020,18/05/2026,Fashion,Keyboard,799,1,15,
+ORD0324,C084,2026-11-11, electronics ,Cycle Helmet,799,1,10,Returned
+ORD0140,C024,,Fashion,Smartwatch,3999,2,,Pending
+ORD0287,C046,08/10/2026,Fashion,T-Shirt,1299,1,20,delivered
+ORD0362,C051,2026-07-20,Home,ML Book,1999,2,15,Cancelled
+ORD0230,C047,2026-02-19,Home,Headphones,1299,1,10,Cancelled
+ORD0033,C058,16/11/2026,Electronics,T-Shirt,2499,2,20,Returned
+ORD0206,C027,2026-01-06,Books,Lamp,5999,3,,
+ORD0080,C034,2026-04-19,Electronics,Headphones,999,1,10,
+ORD0115,C026,2026-07-17,Books,Python Book,3999,2,10,Returned
+ORD0198,C024,05/09/2026,Books,Cycle Helmet,3999,1,,Delivered
+ORD0299,C012,24/02/2026,Home,Keyboard,799,1,5,Pending
+ORD0335,C039,2026-10-10,Home,Shoes,799,1,20,
+ORD0412,C069,2026-07-21,Sports,Cycle Helmet,1999,1,5,Returned
+ORD0174,C082,2026-11-17,Home,Dumbbell,1499,1,15,Pending
+ORD0178,C008,03/09/2026,Sports,Yoga Mat,799,-1,5,Pending
+ORD0016,C067,2026-08-15,Sports,Novel,3999,1,,delivered
+ORD0125,C060,2026-01-12, electronics ,Smartwatch,,1,5,
+ORD0307,C074,23/01/2026,Books,Jacket,3999,1,0,
+ORD0448,C002,10/08/2026, electronics ,Chair,499,1,20,Cancelled
+ORD0036,C068,,Books,Smartwatch,5999,1,5,Delivered
+ORD0037,C036,2026-03-10,Electronics,T-Shirt,1499,1,10,Pending
+ORD0479,C077,2026-08-27, electronics ,Smartwatch,1999,2,5,Delivered
+ORD0289,C078,2026-08-02,Fashion,Yoga Mat,5999,1,5,Pending
+ORD0109,C084,2026-10-22, electronics ,Novel,999,1,0,Cancelled
+ORD0476,C041,2026-05-01,Electronics,Novel,499,2,5,Returned
+ORD0410,C077,2026-08-25,Books,Smartwatch,2499,1,10,Returned
+ORD0074,C013,2026-01-02,Fashion,Mixer,2499,1,5,delivered
+ORD0211,C047,01/05/2026,Home,T-Shirt,2499,1,10,delivered
+ORD0101,C084,2026-05-07,Electronics,T-Shirt,1299,1,5,
+ORD0201,C037,17/05/2026,Electronics,Keyboard,5999,2,15,
+ORD0489,C028,11/04/2026,Fashion,Mixer,799,1,15,Pending
+ORD0152,C058,03/07/2026,Books,ML Book,5999,1,10,Pending
+ORD0236,C063,16/07/2026,Fashion,Python Book,5999,0,15,Pending
+ORD0271,C001,2026-11-27, electronics ,Smartwatch,1299,2,10,
+ORD0429,C051,2026-05-16,Fashion,Novel,1999,2,20,delivered
+ORD0447,C047,2026-04-26,Sports,Chair,1999,2,20,delivered
+ORD0193,C078,2026-02-24, electronics ,Headphones,1299,1,,Cancelled
+ORD0006,C050,2026-06-14,Books,Headphones,,1,10,Returned
+ORD0111,C063,2026-06-10,Fashion,Yoga Mat,5999,1,0,delivered
+ORD0387,C013,2026-02-10,Fashion,Novel,3999,0,20,Pending
+ORD0416,C077,03/03/2026,Sports,Headphones,999,1,,Delivered
+ORD0455,C070,2026-01-09,Sports,Headphones,1999,1,5,delivered
+ORD0450,C034,2026-11-13,Electronics,Dumbbell,2499,1,5,
+ORD0191,C035,2026-09-24,Sports,Keyboard,3999,1,0,Pending
+ORD0358,C033,2026-08-05,Books,Lamp,799,1,5,delivered
+ORD0471,C050,04/04/2026,Fashion,Headphones,1499,1,5,Pending
+ORD0426,C035,,Fashion,Mixer,799,2,5,
+ORD0336,C046,05/06/2026,Fashion,Python Book,,2,10,Cancelled
+ORD0441,C067,,Sports,Chair,,0,15,delivered
+ORD0292,C023,2026-07-26, electronics ,Mixer,999,1,,
+ORD0320,C035,2026-04-21, electronics ,Smartwatch,999,3,5,Pending
+ORD0373,C029,26/06/2026,Fashion,Mixer,3999,3,20,Delivered
+ORD0468,C068,13/11/2026,Books,Jacket,799,1,20,Pending
+ORD0379,C020,2026-09-27,Electronics,Shoes,2499,1,5,
+ORD0042,C031,2026-04-09,Fashion,Novel,799,1,,Delivered
+ORD0472,C082,2026-09-24,Books,Shoes,,0,5,
+ORD0428,C070,2026-11-22,Electronics,Shoes,799,1,0,Returned
+ORD0327,C085,2026-11-12,Books,T-Shirt,5999,0,15,Returned
+ORD0313,C007,2026-07-02, electronics ,ML Book,,-1,,Returned
+ORD0094,C045,2026-05-07,Sports,Yoga Mat,,2,15,Returned
+ORD0121,C015,2026-11-26,Sports,Keyboard,499,1,15,Pending
+ORD0408,C084,2026-11-05,Sports,Novel,799,1,15,Cancelled
+ORD0025,C060,2026-08-22, electronics ,ML Book,999,1,5,Returned
+ORD0474,C042,12/07/2026,Books,Yoga Mat,1999,1,20,Pending
+ORD0442,C022,2026-04-22,Sports,T-Shirt,499,1,,Delivered
+ORD0136,C041,2026-02-15, electronics ,Dumbbell,1299,1,5,
+ORD0062,C038,2026-05-01,Home,Smartwatch,799,2,5,Cancelled
+ORD0103,C008,,Home,Cycle Helmet,799,2,15,Delivered
+ORD0493,C012,16/10/2026,Fashion,T-Shirt,2499,2,,Pending
+ORD0065,C039,, electronics ,Dumbbell,1499,-1,20,
+ORD0057,C050,,Fashion,ML Book,5999,1,15,Delivered
+ORD0224,C058,2026-09-18,Home,Chair,1299,2,,Cancelled
+ORD0117,C004,2026-02-08,Sports,Yoga Mat,5999,1,15,Cancelled
+ORD0209,C049,08/06/2026,Sports,Lamp,499,0,10,
+ORD0180,C008,23/02/2026,Electronics,Shoes,,1,0,Delivered
+ORD0395,C066,2026-11-08,Fashion,Dumbbell,1999,2,0,delivered
+ORD0297,C045,14/08/2026,Books,Smartwatch,2499,2,,Delivered
+ORD0497,C058,2026-03-14,Books,T-Shirt,2499,1,20,delivered
+ORD0254,C050,,Home,ML Book,3999,1,0,Returned
+ORD0261,C056,2026-11-22, electronics ,Lamp,2499,3,,Delivered
+ORD0078,C009,2026-04-05,Books,Python Book,499,1,10,Pending
+ORD0467,C005,2026-11-03,Fashion,Lamp,799,1,20,Cancelled
+ORD0096,C023,01/08/2026,Fashion,Shoes,999,1,10,Pending
+ORD0328,C043,2026-05-24, electronics ,Headphones,3999,1,,delivered
+ORD0270,C032,25/04/2026,Fashion,Python Book,1299,2,10,Cancelled
+ORD0345,C018,2026-02-04, electronics ,Mixer,1999,1,,delivered
+ORD0496,C049,2026-06-13,Books,Novel,1499,1,5,Pending
+ORD0378,C081,2026-03-25,Electronics,Lamp,5999,1,0,
+ORD0009,C079,2026-07-22,Books,Chair,5999,1,5,Cancelled
+ORD0165,C029,08/01/2026, electronics ,Lamp,999,1,20,Delivered
+ORD0222,C032,2026-09-20, electronics ,Cycle Helmet,5999,1,10,Returned
+ORD0196,C038,19/10/2026,Fashion,Python Book,1299,1,0,Returned
+ORD0318,C031,2026-09-13,Home,Shoes,1499,1,15,Pending
+ORD0100,C066,21/02/2026,Fashion,Chair,1299,1,5,Returned
+ORD0399,C049,2026-11-27,Fashion,Cycle Helmet,2499,1,20,Cancelled
+ORD0043,C037,2026-10-16, electronics ,Shoes,499,1,15,
+ORD0498,C018,05/05/2026,Sports,T-Shirt,,2,,
+ORD0097,C003,13/01/2026,Sports,T-Shirt,5999,2,,Returned
+ORD0488,C080,2026-02-04,Fashion,Shoes,1999,1,,Delivered
+ORD0188,C068,21/11/2026,Home,Jacket,2499,2,15,Cancelled
+ORD0072,C075,2026-08-12,Sports,Keyboard,1499,2,0,Returned
+ORD0039,C010,03/07/2026,Books,Jacket,499,1,15,
+ORD0430,C023,17/06/2026,Sports,Headphones,5999,1,15,
+ORD0449,C048,26/01/2026,Fashion,Chair,499,1,10,Pending
+ORD0304,C024,2026-07-06,Sports,Lamp,799,0,20,Returned
+ORD0315,C057,2026-07-20,Fashion,Dumbbell,1999,1,,
+ORD0223,C056,2026-11-22,Electronics,T-Shirt,,1,20,Delivered
+ORD0005,C023,2026-09-11,Books,Chair,5999,1,,Delivered
+ORD0183,C049,18/07/2026,Fashion,Headphones,499,1,15,Cancelled
+ORD0385,C028,2026-09-03,Sports,Novel,,1,20,Pending
+ORD0081,C076,15/06/2026,Electronics,Dumbbell,5999,1,,Pending
+ORD0247,C013,2026-06-22, electronics ,ML Book,999,3,15,Delivered
+ORD0413,C023,18/09/2026,Home,Novel,1499,-1,15,Pending
+ORD0484,C062,2026-09-14,Books,Yoga Mat,1499,1,15,Cancelled
+ORD0015,C079,20/06/2026, electronics ,Cycle Helmet,999,2,,Cancelled
+ORD0384,C019,01/09/2026,Electronics,Lamp,999,1,,Delivered
+ORD0491,C007,2026-05-07,Sports,Keyboard,1499,1,0,Delivered
+ORD0348,C024,26/10/2026,Books,Smartwatch,999,1,15,Returned
+ORD0138,C060,2026-01-12,Books,T-Shirt,999,1,15,Pending
+ORD0118,C013,2026-02-12, electronics ,Novel,1999,1,15,Returned
+ORD0228,C060,11/09/2026,Fashion,Shoes,1299,2,5,
+ORD0040,C054,08/02/2026,Books,Keyboard,999,1,20,Pending
+ORD0124,C031,2026-01-12, electronics ,Keyboard,2499,1,10,
+ORD0274,C051,2026-03-08, electronics ,Novel,499,1,,Returned
+ORD0277,C012,2026-10-02, electronics ,Headphones,999,-1,10,Returned
+ORD0010,C084,,Home,ML Book,499,1,10,Cancelled
+ORD0350,C067,2026-10-24,Books,Mixer,499,-1,20,
+ORD0123,C071,18/09/2026,Electronics,Shoes,799,2,10,Cancelled
+ORD0173,C031,2026-10-01,Electronics,Mixer,1499,3,,Delivered
+ORD0087,C043,19/09/2026, electronics ,Yoga Mat,799,1,5,Cancelled
+ORD0085,C052,14/06/2026,Sports,Keyboard,5999,1,15,Delivered
+ORD0480,C016,27/07/2026,Fashion,Novel,2499,1,0,
+ORD0260,C066,2026-03-09,Fashion,Headphones,5999,2,20,Pending
+ORD0463,C045,19/03/2026,Home,Cycle Helmet,5999,1,20,Cancelled
+ORD0221,C052,,Books,Mixer,999,1,15,
+ORD0284,C081,2026-07-07,Books,Headphones,1499,1,5,Cancelled
+ORD0363,C071,2026-09-10, electronics ,T-Shirt,999,1,20,delivered
+ORD0102,C042,, electronics ,Dumbbell,3999,3,20,delivered
+ORD0458,C007,2026-08-21, electronics ,Python Book,5999,1,10,Delivered
+ORD0396,C006,2026-03-24,Fashion,Shoes,,3,,delivered
+ORD0176,C058,26/02/2026,Books,Novel,1299,1,,Returned
+ORD0351,C020,12/11/2026,Books,Novel,799,1,,Delivered
+ORD0356,C080,15/06/2026,Books,Dumbbell,1999,1,0,
+ORD0490,C049,2026-03-23,Books,Mixer,5999,2,20,Pending
+ORD0285,C035,17/06/2026,Fashion,Lamp,3999,2,15,Returned
+ORD0422,C010,17/02/2026,Books,Dumbbell,,1,10,Returned
+ORD0407,C079,04/03/2026,Books,Python Book,5999,-1,15,Pending
+ORD0340,C078,, electronics ,Headphones,1499,1,,Cancelled
+ORD0079,C070,2026-10-01,Home,T-Shirt,1299,1,5,Delivered
+ORD0018,C070,2026-04-03,Sports,Shoes,2499,1,,Delivered
+ORD0414,C085,2026-06-25,Electronics,Cycle Helmet,1499,1,20,delivered
+ORD0066,C049,2026-07-28,Books,Chair,3999,1,5,Pending
+ORD0390,C036,08/11/2026,Home,Yoga Mat,999,1,10,
+ORD0177,C020,07/10/2026,Fashion,Smartwatch,,1,0,Pending
+ORD0052,C016,10/08/2026,Electronics,Cycle Helmet,499,1,10,Pending
+ORD0213,C011,10/07/2026, electronics ,Keyboard,,3,10,delivered
+ORD0317,C059,2026-04-27,Electronics,ML Book,499,1,5,
+ORD0055,C044,03/05/2026,Books,Dumbbell,1299,3,20,Delivered
+ORD0164,C069,2026-05-24,Home,Keyboard,1999,2,,
+ORD0240,C022,12/10/2026,Books,Yoga Mat,799,1,5,delivered
+ORD0144,C082,,Electronics,Smartwatch,,1,,
+ORD0090,C024,2026-11-27,Home,Novel,5999,1,20,Returned
+ORD0485,C010,2026-10-24,Home,Dumbbell,,1,20,Returned
+ORD0012,C006,2026-04-26,Fashion,Smartwatch,1299,-1,10,Pending
+ORD0106,C065,2026-01-15, electronics ,Python Book,3999,2,5,Delivered
+ORD0301,C007,2026-11-10,Sports,Cycle Helmet,5999,2,10,Pending
+ORD0259,C054,10/11/2026,Sports,Mixer,1299,1,0,Cancelled
+ORD0205,C035,07/10/2026,Electronics,Lamp,,1,20,
+ORD0054,C032,27/08/2026,Sports,Jacket,3999,1,20,delivered
+ORD0218,C074,23/11/2026,Fashion,Chair,999,1,10,Cancelled
+ORD0415,C079,26/06/2026, electronics ,Cycle Helmet,999,1,5,
+ORD0380,C010,26/05/2026,Books,Lamp,499,1,0,Returned
+ORD0402,C032,2026-10-06,Electronics,Yoga Mat,3999,2,5,Pending
+ORD0481,C041,2026-07-02,Books,Novel,499,0,,delivered
+ORD0120,C015,20/09/2026,Home,Headphones,1499,1,5,Returned
+ORD0322,C067,2026-08-09,Books,Chair,2499,1,10,Pending
+ORD0031,C064,2026-10-22,Home,Yoga Mat,1299,2,20,Cancelled
+ORD0001,C027,2026-05-12, electronics ,T-Shirt,2499,1,0,
+ORD0050,C033,2026-09-02,Home,Yoga Mat,1499,-1,15,Cancelled
+ORD0294,C029,, electronics ,Keyboard,,1,20,Delivered
+ORD0182,C068,06/09/2026,Fashion,Keyboard,5999,1,,delivered
+ORD0060,C049,03/06/2026,Home,Cycle Helmet,1499,1,20,
+ORD0157,C030,, electronics ,Headphones,,2,10,Pending
+ORD0308,C006,2026-03-06,Sports,Python Book,999,1,15,
+ORD0359,C006,11/02/2026, electronics ,Keyboard,2499,1,15,Pending
+ORD0207,C043,19/07/2026,Sports,Cycle Helmet,799,1,5,delivered
+ORD0446,C068,21/10/2026, electronics ,Jacket,,3,15,Pending
+ORD0246,C042,2026-07-27,Home,Smartwatch,5999,1,5,Pending
+ORD0162,C041,10/04/2026,Sports,Chair,5999,1,5,Pending
+ORD0187,C008,2026-09-08,Books,Jacket,1499,1,,
+ORD0134,C015,2026-07-11,Electronics,Novel,999,2,10,delivered
+ORD0128,C044,24/08/2026,Fashion,Chair,1499,1,10,
+ORD0145,C039,26/11/2026,Sports,Python Book,1499,0,10,
+ORD0334,C029,2026-04-01, electronics ,Chair,499,1,20,Returned
+ORD0272,C036,2026-04-14,Electronics,Lamp,799,1,20,delivered
+ORD0389,C073,2026-11-10,Books,Dumbbell,3999,1,20,Returned
+ORD0283,C053,21/05/2026,Books,Shoes,499,3,20,Delivered
+ORD0160,C049,22/08/2026,Home,Headphones,999,2,5,Cancelled
+ORD0482,C077,24/07/2026,Books,Mixer,5999,1,5,Delivered
+ORD0135,C028,25/05/2026,Books,Dumbbell,5999,1,20,
+ORD0067,C078,2026-07-09, electronics ,Chair,1499,1,,Returned
+ORD0163,C019,2026-11-18,Home,Lamp,1499,1,20,Returned
+ORD0273,C082,2026-02-19,Sports,Python Book,2499,1,15,Pending
+ORD0456,C005,2026-04-13,Fashion,Chair,2499,1,0,
+ORD0248,C021,2026-01-14,Home,Headphones,999,2,15,
+ORD0342,C064,06/01/2026,Fashion,Novel,1299,1,,Cancelled
+ORD0288,C073,,Fashion,Novel,1999,1,20,delivered
+ORD0030,C042,2026-08-14,Fashion,Lamp,,2,15,Returned
+ORD0264,C074,2026-07-09, electronics ,Lamp,799,1,10,Cancelled
+ORD0108,C050,11/02/2026,Home,ML Book,499,0,,
+ORD0376,C050,2026-01-22,Home,Jacket,,3,5,
+ORD0169,C068,10/08/2026,Sports,Headphones,1499,3,20,Pending
+ORD0141,C045,2026-05-06,Books,Smartwatch,799,2,5,Delivered
+ORD0063,C023,2026-10-22,Electronics,Jacket,1299,2,15,Cancelled
+ORD0483,C074,11/02/2026, electronics ,T-Shirt,2499,1,15,Pending
+ORD0242,C036,2026-02-05, electronics ,Python Book,1499,2,,
+ORD0404,C011,2026-01-24,Fashion,Dumbbell,,3,,Pending
+ORD0454,C040,07/06/2026,Sports,Smartwatch,1299,1,5,Cancelled
+ORD0443,C014,2026-01-25,Home,Keyboard,3999,2,0,delivered
+ORD0035,C016,2026-08-09, electronics ,Python Book,1999,1,,Returned
+ORD0346,C024,2026-05-24,Electronics,Chair,1999,2,20,Cancelled
+ORD0189,C029,2026-03-25,Home,Cycle Helmet,999,1,15,delivered
+ORD0364,C065,2026-06-22,Books,Jacket,,1,,
+ORD0154,C067,05/06/2026,Sports,Python Book,2499,2,0,Pending
+ORD0048,C036,17/11/2026,Fashion,Keyboard,1499,3,0,Cancelled
+ORD0295,C082,2026-02-08,Electronics,Cycle Helmet,999,1,,
+ORD0185,C006,2026-08-20,Sports,Smartwatch,799,3,0,delivered
+ORD0419,C084,2026-03-22,Electronics,Python Book,5999,1,20,Delivered
+ORD0453,C017,2026-01-06, electronics ,Smartwatch,999,1,20,
+ORD0146,C019,,Home,Keyboard,999,2,15,Returned
+ORD0083,C017,2026-02-11,Home,Keyboard,3999,2,0,
+ORD0337,C065,,Fashion,Headphones,1299,1,,Returned
+ORD0214,C035,2026-07-06,Sports,Python Book,5999,1,,Delivered
+ORD0421,C029,2026-09-19,Books,Headphones,5999,1,,Cancelled
+ORD0431,C075,22/04/2026,Electronics,ML Book,3999,1,,Returned
+ORD0045,C022,2026-05-27,Home,Novel,1299,0,5,
+ORD0170,C024,2026-06-06,Electronics,Cycle Helmet,1499,1,0,Returned
+ORD0153,C047,26/06/2026,Fashion,Python Book,799,1,0,Pending
+ORD0466,C079,2026-11-16,Home,ML Book,2499,1,20,Cancelled
+ORD0341,C026,26/02/2026,Books,Headphones,5999,3,0,Returned
+ORD0019,C062,25/10/2026,Electronics,Shoes,2499,1,20,Returned
+ORD0179,C051,2026-09-15,Home,Yoga Mat,3999,3,0,
+ORD0029,C056,2026-07-12,Fashion,Keyboard,2499,2,0,Pending
+ORD0076,C047,2026-06-07,Electronics,Cycle Helmet,1499,1,,Returned
+ORD0475,C001,15/08/2026, electronics ,Python Book,1299,1,20,Returned
+ORD0406,C017,08/07/2026,Electronics,T-Shirt,1999,2,20,delivered
+ORD0107,C037,2026-09-20,Sports,Shoes,3999,2,20,Returned
+ORD0411,C084,17/01/2026,Fashion,Jacket,499,1,20,Returned
+ORD0143,C073,2026-03-22,Electronics,T-Shirt,,3,5,Delivered
+ORD0281,C022,2026-06-04,Books,Shoes,3999,1,0,
+ORD0417,C079,24/07/2026, electronics ,Mixer,1299,1,0,Returned
+ORD0004,C043,22/04/2026,Home,Yoga Mat,1999,1,5,Returned
+ORD0487,C019,,Sports,Headphones,1499,1,10,delivered
+ORD0227,C044,2026-01-26, electronics ,Yoga Mat,1999,1,10,
+ORD0465,C031,,Home,Keyboard,5999,1,,Delivered
+ORD0367,C046,2026-05-07,Sports,Lamp,999,1,,Pending
+ORD0244,C066,26/02/2026, electronics ,Chair,2499,1,15,
+ORD0302,C062,,Fashion,Yoga Mat,999,1,10,Delivered
+ORD0112,C085,2026-09-25,Home,Jacket,799,1,0,delivered
+ORD0122,C046,,Fashion,Keyboard,5999,3,5,Cancelled
+ORD0253,C081,2026-11-06, electronics ,Python Book,,1,20,Cancelled
+ORD0439,C022,2026-07-20, electronics ,ML Book,3999,2,0,Cancelled
+ORD0003,C005,06/02/2026,Sports,Lamp,2499,-1,,delivered
+ORD0279,C002,2026-02-26,Electronics,Python Book,1299,1,15,delivered
+ORD0256,C083,2026-09-07,Electronics,Lamp,1299,2,20,Cancelled
+ORD0255,C078,,Home,Jacket,1299,1,,Delivered
+ORD0445,C057,18/05/2026,Fashion,Keyboard,1999,1,15,Pending
+ORD0007,C047,2026-09-22,Sports,Headphones,2499,1,20,
+ORD0130,C055,,Fashion,Mixer,799,1,10,Cancelled
+ORD0319,C012,2026-09-12,Home,Yoga Mat,999,2,20,Cancelled
+ORD0002,C023,2026-10-24,Sports,Headphones,1999,2,15,delivered
+ORD0368,C049,2026-07-08,Sports,ML Book,1299,0,20,
+ORD0068,C081,2026-11-07,Electronics,Jacket,,1,5,
+ORD0061,C030,2026-02-08, electronics ,Yoga Mat,5999,1,20,Cancelled
+ORD0382,C039,2026-02-12,Books,Python Book,799,3,0,Returned
+ORD0321,C033,2026-11-06,Books,Smartwatch,499,2,5,
+ORD0148,C032,28/10/2026,Fashion,Shoes,999,1,0,Pending
+ORD0229,C058,2026-07-13,Books,Shoes,999,0,,Cancelled
+ORD0159,C053,2026-06-14,Books,Keyboard,1299,1,15,Cancelled
+ORD0158,C032,2026-10-25,Electronics,Cycle Helmet,999,2,,
+ORD0215,C033,2026-05-16,Fashion,Jacket,2499,1,15,
+ORD0027,C014,2026-04-03, electronics ,ML Book,2499,1,,
+ORD0372,C007,, electronics ,Mixer,499,1,15,
+ORD0075,C084,19/03/2026,Electronics,Dumbbell,3999,1,,Pending
+ORD0425,C037,2026-09-18,Electronics,Shoes,1999,1,10,
+ORD0077,C085,2026-05-07,Fashion,Novel,1999,1,15,
+ORD0338,C085,2026-09-20,Electronics,Keyboard,2499,0,10,Delivered
+ORD0290,C042,2026-04-26,Electronics,Yoga Mat,499,1,20,delivered
+ORD0172,C050,2026-08-11,Fashion,Dumbbell,799,1,5,Returned
+ORD0088,C065,,Fashion,Lamp,2499,1,10,
+ORD0023,C054,2026-06-11,Home,Yoga Mat,1999,1,15,Cancelled
+ORD0436,C028,2026-01-13,Home,Chair,1499,2,20,
+ORD0282,C024,2026-11-14,Home,Dumbbell,3999,1,15,Cancelled
+ORD0194,C040,2026-07-15,Home,Shoes,5999,1,10,Pending
+ORD0082,C008,2026-11-17,Sports,Shoes,,1,,Cancelled
+ORD0394,C060,2026-10-24,Books,Jacket,1999,1,5,Delivered
+ORD0262,C085,2026-08-20, electronics ,T-Shirt,799,1,0,Delivered
+ORD0197,C033,2026-08-18,Sports,Jacket,2499,3,5,
+ORD0427,C026,2026-04-28,Fashion,Jacket,3999,1,5,Returned
+ORD0044,C085,,Fashion,Dumbbell,799,-1,5,Delivered
+ORD0186,C074,2026-09-10,Books,Novel,1299,1,5,Returned
+ORD0325,C085,28/10/2026,Home,Jacket,999,2,5,delivered
+ORD0374,C028,2026-09-13, electronics ,ML Book,999,1,20,Returned
+ORD0059,C053,2026-02-17, electronics ,Python Book,1999,1,15,Delivered
+ORD0366,C035,2026-03-02,Fashion,ML Book,799,1,15,
+ORD0064,C059,2026-03-08,Home,Novel,1299,2,20,Delivered
+ORD0469,C084,2026-10-23,Sports,Lamp,499,1,5,Cancelled
+ORD0477,C046,04/01/2026,Fashion,Python Book,5999,2,20,Returned
+ORD0355,C072,21/05/2026,Fashion,Novel,5999,1,0,
+ORD0375,C015,2026-09-16, electronics ,Chair,1499,1,20,Cancelled
+ORD0129,C078,14/02/2026,Fashion,Cycle Helmet,1999,2,10,Returned
+ORD0386,C024,2026-10-27, electronics ,Jacket,999,1,5,Delivered
+ORD0371,C034,14/05/2026,Fashion,T-Shirt,999,2,0,Pending
+ORD0457,C021,2026-08-13, electronics ,Keyboard,5999,-1,5,Delivered
+ORD0478,C052,,Books,Lamp,,1,5,
+ORD0303,C051,2026-02-16,Sports,Shoes,999,0,10,
+ORD0233,C050,12/03/2026,Sports,Mixer,799,1,10,delivered
+ORD0092,C040,2026-07-15, electronics ,Smartwatch,5999,1,15,Pending
+ORD0013,C052,23/07/2026,Fashion,Headphones,3999,1,,
+ORD0231,C079,11/10/2026,Sports,Keyboard,1499,-1,15,Delivered
+ORD0166,C071,2026-08-04,Fashion,Smartwatch,2499,1,,
+ORD0461,C017,2026-11-05,Sports,Lamp,499,1,10,Returned
+ORD0433,C058,2026-06-12,Fashion,Cycle Helmet,1299,1,,delivered
+ORD0070,C033,2026-06-17,Sports,Shoes,1299,1,20,
+ORD0280,C034,,Electronics,T-Shirt,2499,1,,Delivered
+ORD0357,C082,2026-11-08,Home,Mixer,3999,1,0,Pending
+ORD0300,C013,2026-03-20,Home,Yoga Mat,499,1,,delivered
+ORD0093,C035,2026-03-25,Sports,Novel,799,1,5,Cancelled
+ORD0058,C064,2026-11-26,Electronics,Lamp,3999,1,15,Pending
+ORD0257,C047,2026-11-20,Home,Yoga Mat,799,1,15,Cancelled
+ORD0370,C058,2026-10-07,Fashion,Mixer,,2,,Delivered
+ORD0047,C030,2026-06-20, electronics ,Keyboard,,1,15,Pending
+ORD0420,C002,19/04/2026, electronics ,Mixer,2499,1,,Delivered
+ORD0331,C024,2026-07-19,Electronics,Shoes,999,1,10,Returned
+ORD0238,C070,2026-02-09,Electronics,Novel,5999,1,20,Cancelled
+ORD0073,C083,2026-10-18,Electronics,Keyboard,1299,2,0,Cancelled
+ORD0409,C076,2026-04-26, electronics ,Mixer,499,2,15,Pending
+ORD0354,C014,2026-02-16,Sports,Smartwatch,3999,2,10,Delivered
+ORD0028,C009,2026-06-18,Books,Novel,799,3,0,Returned
+ORD0432,C044,,Home,Python Book,1499,1,20,Cancelled
+ORD0151,C047,09/06/2026,Electronics,Chair,5999,1,0,Delivered
+ORD0217,C078,2026-11-20, electronics ,Lamp,3999,1,15,Cancelled
+ORD0086,C009,05/11/2026,Electronics,Lamp,2499,1,,Delivered
+ORD0237,C059,2026-05-08,Books,Keyboard,1299,1,0,Cancelled
+ORD0147,C060,2026-09-18,Electronics,Chair,2499,1,10,Cancelled
+ORD0397,C050,2026-01-22,Sports,Smartwatch,1499,1,5,Delivered
+ORD0156,C015,2026-08-27,Sports,Novel,3999,3,10,Returned
+ORD0204,C022,2026-09-16,Electronics,Smartwatch,2499,1,15,Cancelled
+ORD0226,C013,16/06/2026,Sports,Mixer,1499,1,15,
+ORD0150,C077,02/05/2026, electronics ,Cycle Helmet,1299,1,20,Cancelled
+ORD0098,C003,10/02/2026,Home,Python Book,2499,3,15,Pending
+ORD0026,C014,2026-02-25,Books,T-Shirt,,3,,Returned
+ORD0323,C037,,Home,Keyboard,499,2,,Delivered
+ORD0464,C034,2026-02-17,Books,Chair,,2,5,Cancelled
+ORD0265,C021,2026-08-28,Home,Yoga Mat,5999,1,0,Pending
+ORD0473,C085,2026-03-18,Fashion,Cycle Helmet,2499,1,5,Pending
+ORD0286,C075,2026-01-26,Fashion,Python Book,1299,1,10,Delivered
+ORD0021,C017,13/03/2026,Books,Keyboard,2499,1,,Delivered
+ORD0438,C037,2026-10-21,Home,Chair,,1,20,
+ORD0203,C011,2026-08-19, electronics ,Cycle Helmet,799,1,15,Delivered
+ORD0276,C040,25/04/2026,Sports,Dumbbell,1999,1,0,Delivered
+ORD0266,C006,2026-01-28,Sports,Smartwatch,1299,2,0,Cancelled
+ORD0126,C026,2026-08-02,Electronics,Shoes,999,1,,Returned
+ORD0440,C041,2026-02-06, electronics ,ML Book,,1,0,
+ORD0234,C072,2026-08-21,Fashion,ML Book,2499,1,5,Returned
+ORD0232,C076,,Electronics,Mixer,1999,2,20,delivered
+ORD0056,C069,28/03/2026,Sports,Chair,1499,3,20,Returned
+ORD0267,C054,2026-11-14, electronics ,Shoes,999,1,20,Returned
+ORD0020,C029,20/04/2026,Home,Dumbbell,2499,2,,Cancelled
+ORD0403,C022,2026-09-02,Home,Python Book,999,1,,Pending
+ORD0361,C014,2026-03-23,Sports,Cycle Helmet,,2,20,Pending
+ORD0329,C060,2026-06-12,Electronics,Chair,1299,1,15,Delivered
+ORD0269,C026,2026-02-18,Home,Cycle Helmet,1499,1,10,Returned
+ORD0275,C020,2026-02-07,Electronics,Lamp,3999,1,5,Cancelled
+ORD0305,C011,2026-05-19, electronics ,Dumbbell,3999,1,5,Pending
+ORD0293,C038,2026-10-27,Fashion,Python Book,1999,1,,
+ORD0459,C051,2026-03-26,Fashion,T-Shirt,2499,1,0,Delivered
+ORD0495,C081,2026-05-08,Home,Chair,1999,1,,Delivered
+ORD0202,C068,,Home,Dumbbell,999,1,0,Returned
+ORD0161,C079,2026-11-25,Sports,Python Book,1999,2,10,delivered
+ORD0369,C082,2026-05-07, electronics ,Mixer,5999,1,0,
+ORD0195,C048,2026-08-25,Home,Dumbbell,3999,1,,Delivered
+ORD0423,C073,23/08/2026,Sports,Headphones,5999,1,20,Returned
+ORD0377,C006,17/08/2026,Home,Mixer,499,2,10,delivered
+ORD0312,C023,2026-08-19,Home,Dumbbell,1499,1,,delivered
+ORD0022,C060,2026-01-03,Fashion,Yoga Mat,,3,,Returned
+ORD0398,C075,2026-09-21,Books,Keyboard,1999,1,,delivered
+ORD0208,C078,2026-02-14,Books,Keyboard,5999,1,0,Cancelled
+ORD0219,C071,2026-10-07,Electronics,Mixer,2499,1,0,Cancelled
+ORD0127,C037,2026-05-02,Home,Python Book,2499,2,15,
+ORD0235,C063,2026-10-02,Fashion,T-Shirt,999,1,15,Cancelled
+ORD0451,C035,10/11/2026,Sports,T-Shirt,5999,3,,Delivered
+ORD0167,C012,2026-05-11, electronics ,Cycle Helmet,3999,0,5,delivered
+ORD0486,C042,2026-07-14,Home,Novel,799,1,,
+ORD0251,C062,2026-06-27,Electronics,Yoga Mat,499,1,,Cancelled
+ORD0499,C041,2026-09-18,Fashion,Novel,999,1,0,Delivered
+ORD0444,C017,2026-04-24,Books,Headphones,2499,1,5,Delivered
+ORD0225,C011,04/05/2026,Electronics,Novel,5999,1,10,delivered
+ORD0091,C019,2026-03-19, electronics ,Mixer,1999,1,5,Delivered
+ORD0034,C068,12/08/2026,Home,Shoes,2499,1,10,
+ORD0105,C074,24/01/2026, electronics ,Python Book,2499,2,20,Returned
+ORD0388,C080,2026-11-21,Electronics,Yoga Mat,1999,1,5,Returned
+ORD0104,C083,2026-01-12,Electronics,Mixer,3999,2,0,Pending
+ORD0344,C013,2026-08-10,Fashion,Headphones,1499,0,5,Returned
+ORD0381,C016,11/01/2026,Books,Yoga Mat,2499,2,,
+ORD0114,C061,2026-08-08,Fashion,Shoes,3999,3,10,
+ORD0212,C004,2026-09-18,Electronics,Smartwatch,999,1,15,Pending
+ORD0139,C010,,Fashion,Smartwatch,799,1,15,
+ORD0008,C053,2026-02-24,Home,Chair,,1,,
+ORD0392,C010,2026-04-09,Electronics,Keyboard,1499,1,20,
+ORD0210,C035,2026-05-26,Fashion,ML Book,2499,1,20,
+ORD0017,C070,2026-05-08,Electronics,Lamp,3999,1,,delivered
+ORD0116,C037,2026-02-23,Electronics,Headphones,3999,1,20,Returned
+ORD0099,C068,14/10/2026,Electronics,Dumbbell,1999,1,15,Returned
+ORD0084,C078,10/08/2026,Sports,Python Book,5999,1,15,
+ORD0071,C072,08/11/2026,Home,Lamp,799,2,0,Cancelled
+ORD0243,C063,08/11/2026,Fashion,Jacket,1299,1,,
+ORD0252,C083,2026-06-10, electronics ,Headphones,799,1,10,Delivered
+ORD0199,C081,2026-01-25,Fashion,Python Book,499,1,,
+ORD0437,C045,2026-06-12,Electronics,Smartwatch,3999,1,10,Delivered
+ORD0121,C015,2026-11-26,Sports,Keyboard,499,1,15,Pending
+ORD0192,C062,2026-10-24,Fashion,ML Book,499,1,5,Returned
+ORD0333,C001,14/08/2026,Electronics,Jacket,,1,,delivered
+ORD0365,C069,19/11/2026,Home,Chair,799,1,20,Delivered
+ORD0241,C042,2026-09-09, electronics ,Shoes,499,3,10,Returned
+ORD0310,C067,,Sports,Lamp,1499,2,15,Cancelled
+ORD0434,C049,08/09/2026,Fashion,Python Book,1299,1,,
+ORD0258,C003,2026-11-06,Books,Python Book,2499,1,20,Delivered
+ORD0069,C038,2026-10-12,Home,Keyboard,1499,2,0,Cancelled
+ORD0245,C082,28/02/2026, electronics ,Mixer,3999,2,10,Returned
+ORD0400,C022,17/03/2026,Fashion,Lamp,1999,2,15,Pending
+ORD0353,C059,2026-11-13,Sports,Keyboard,5999,1,20,Cancelled
+ORD0041,C040,28/10/2026,Books,Jacket,5999,1,15,Delivered
+ORD0184,C079,26/11/2026,Electronics,Lamp,999,1,5,delivered
+ORD0051,C047,02/04/2026,Books,ML Book,499,-1,20,
+ORD0352,C042,06/02/2026,Fashion,Smartwatch,999,2,15,Returned
+ORD0492,C003,2026-11-28,Home,Keyboard,2499,-1,10,Cancelled
+ORD0494,C051,10/06/2026, electronics ,Yoga Mat,5999,1,0,Delivered
+ORD0306,C069,13/09/2026, electronics ,Dumbbell,,1,20,Pending
+ORD0119,C058,27/03/2026,Books,T-Shirt,999,1,10,Delivered
+ORD0500,C020,2026-08-24,Fashion,Lamp,2499,1,10,delivered
+ORD0291,C076,12/11/2026,Electronics,ML Book,999,1,20,Returned
+ORD0311,C013,,Home,Jacket,999,3,20,Returned
+ORD0137,C047,2026-05-28,Books,Headphones,5999,2,10,Delivered
+ORD0316,C065,2026-09-26,Sports,Yoga Mat,5999,1,0,Pending
+ORD0314,C030,2026-05-09,Fashion,Chair,499,1,10,
+ORD0391,C014,10/08/2026,Fashion,Mixer,3999,2,15,Pending
+ORD0014,C007,23/09/2026,Books,Headphones,799,1,5,Delivered
+ORD0095,C008,,Electronics,Python Book,3999,2,,Returned

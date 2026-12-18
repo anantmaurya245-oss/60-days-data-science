@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Three tailored resumes, GitHub/LinkedIn polish, applications, mock interviews. See ../resume/ and ../interview-prep/.
+
+## Study from
+DataLemur, LeetCode SQL 50
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

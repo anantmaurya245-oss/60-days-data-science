@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+SQL joins, GROUP BY/HAVING, CTEs, window functions. Excel XLOOKUP, pivots, charts.
+
+## Study from
+Mode SQL Tutorial, DataLemur, LeetCode SQL 50, Alex The Analyst
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

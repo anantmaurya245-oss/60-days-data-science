@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Linear/logistic regression, train-test split, overfitting, metrics (MAE/RMSE, precision/recall, F1, ROC-AUC).
+
+## Study from
+Andrew Ng ML Specialization Course 1, Kaggle Intro to ML, StatQuest
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

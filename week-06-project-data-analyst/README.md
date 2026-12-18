@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Project 1: SQL analysis + Power BI/Excel dashboard + recommendations. See ../projects/project-1-data-analyst/.
+
+## Study from
+Mode SQL, Microsoft Learn
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

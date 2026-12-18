@@ -12,3 +12,15 @@
 
 ## Output
 - 
+
+## Tasks
+Trees, random forest, XGBoost, cross-validation, pipelines, feature engineering, K-means/PCA, Power BI + DAX.
+
+## Study from
+Kaggle Intermediate ML + Feature Engineering, scikit-learn docs, Microsoft Learn Power BI
+
+## Checklist
+- [ ] Daily commits this week
+- [ ] 2 SQL questions/day logged in ../sql-practice/
+- [ ] Weekly output shipped and linked in main README log
+- [ ] Sunday check-in done

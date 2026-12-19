@@ -14,6 +14,7 @@ This repo is my 2-month sprint to become internship-ready for **Data Science, ML
 
 ## Start here (one place for everything)
 - 📚 [RESOURCES.md](RESOURCES.md) — where to study from, week by week, with links
+- 🎬 [YOUTUBE.md](YOUTUBE.md) — YouTube videos organized day by day (Day 1-56): kya dekhna hai, kab dekhna hai
 - 🗺️ [ROADMAP.md](ROADMAP.md) — the full 2-month roadmap
 - 🧭 [STUDY-GUIDE.md](STUDY-GUIDE.md) — daily routine + how to open your coding space
 - 💻 **Coding space:** green **Code** button → **Codespaces** → **Create codespace on main** (Python + Jupyter + all libraries pre-installed)
